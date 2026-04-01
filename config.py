@@ -6,7 +6,7 @@ Central Configuration
 import os
 
 # ── Gemini API ──────────────────────────────────────────────
-GEMINI_API_KEY = "AIzaSyCU2ltxvif9n0ICSzIufxlhOgAePPsc5yU"
+# GEMINI_API_KEY = put your api key here 
 GEMINI_MODEL = "gemini-2.0-flash"
 
 # ── Paths ───────────────────────────────────────────────────
